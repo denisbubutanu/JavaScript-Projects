@@ -12,6 +12,6 @@ There are also some light tweaks to some of the UI elements such as the "INSUFFI
 
 ## How to run?
 
-Using GitHub Pages, the following link should allow you to see the code in action: 
+Using GitHub Pages, the following link should allow you to see the code in action: https://denisbubutanu.github.io/JavaScript-Projects/iterated-projects/cash-register/improved/index.html
 
 Note, this implementation should look similar to the original one, although I added some extra functionality through the "Reset" button as well as some slightly different UI elements. It should also give the same answer as the original version.
