@@ -108,9 +108,9 @@ const displayChange = (denomination, amount) => {
 /* Function used to handle the case in which the function does not have enough funds for exact change */
 const insufficientFunds = () => {
   alert("INSUFFICIENT_FUNDS");
+  resetDrawer(cid);
   const cashInput = document.querySelector("#cash");
   cashInput.value = "";
-  resetDrawer(cid);
 }
 
 /* Event listener for when the purchase button is clicked. It also adds an extra check that what is input in the input field is a number */
