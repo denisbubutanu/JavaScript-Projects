@@ -20,7 +20,9 @@ let cid = [
 ];
 
 
-/* I added a "legend" of sorts that actually tells the code how much each denomination is worth. I probably would have chosen to add this directly into the the cid array above had that array not been constrained by certain tests I needed my code to pass that necessitated that cid array be untouched other than the values themselves */
+/* I added a "legend" of sorts that actually tells the code how much each denomination is worth. I probably would have chosen to add 
+this directly into the the cid array above had that array not been constrained by certain tests I needed my code to pass 
+that necessitated that cid array be untouched other than the values themselves */
 let monetaryValues = [
   ['ONE HUNDRED', 100],
   ['TWENTY', 20],
