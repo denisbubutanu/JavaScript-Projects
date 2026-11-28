@@ -110,6 +110,7 @@ const insufficientFunds = () => {
   alert("INSUFFICIENT_FUNDS");
   const cashInput = document.querySelector("#cash");
   cashInput.value = "";
+  resetDrawer(cid);
 }
 
 /* Event listener for when the purchase button is clicked. It also adds an extra check that what is input in the input field is a number */
