@@ -57,7 +57,9 @@ const clearDrawer = () => {
   cashRegister.appendChild(titleDiv);
   }
 
-/* Second main function of the project. The purpose of this function serves mostly to check if there exist denominations to split the change and to move on to the next available denomination if not. If there is no more of a certain denomination, then we eliminate that entry in the monetaryValues array. */
+/* Second main function of the project. The purpose of this function serves mostly to check if there exist denominations to split 
+the change and to move on to the next available denomination if not. If there is no more of a certain denomination, then we 
+eliminate that entry in the monetaryValues array. */
 const registerChangeCalculation = (bigArray, denomination, value) => {
   const target = bigArray.find(array => array[0] === denomination);
     if (target && target[1] > 0) {
@@ -86,7 +88,10 @@ const cashPriceCompare = () => {
 /* Defines an empty denomination tracker */
 let denominationTracker = {};
 
-/* Main function of the project. I have chosen to tackle this problem recursively. Broadly, this function calculates the difference between the cash presented by the user and the price of the item and then takes the highest deniomination that is still lower than this difference. It then calculates the difference between that and the next highest denomination recursively, until there value is 0 and we have our answer. It then makes sure to cut the entry of the denomination that has reached 0, update the drawer, etc.  */
+/* Main function of the project. I have chosen to tackle this problem recursively. Broadly, this function calculates the difference 
+between the cash presented by the user and the price of the item and then takes the highest deniomination that is still lower than this difference. 
+It then calculates the difference between that and the next highest denomination recursively, until there value is 0 and we have our answer. 
+It then makes sure to cut the entry of the denomination that has reached 0, update the drawer, etc.  */
 const calculateChange = (num1, num2) => {
   if (!changeDueSection.textContent.includes("Status: OPEN")) {
     changeDueSection.textContent = "Status: OPEN ";
