@@ -1,7 +1,7 @@
 let itemPrice = document.querySelector("#price span");
 let cashRegister = document.querySelector("#register");
 const purchaseBtn = document.querySelector("#purchase-btn");
-let price = 19.5;
+let price = 1.87;
 itemPrice.textContent = price;
 let changeDueSection = document.querySelector("#change-due");
 
