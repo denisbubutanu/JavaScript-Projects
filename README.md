@@ -6,4 +6,6 @@ The "other-projects" folder are projects focused on one or two key skills such a
 
 Each project will also have HTML and CSS code, although I wanted the focus of these projects to be more about the JavaScript code. Despite this, I learned quite a few new HTML and CSS concepts in the meantime such as defining CSS variables (particularly for colors) in the :root, as well as using other units such as vw, vh, rem, etc to improve the responsiveness of my code. 
 
+Note, similar to HTML and CSS, I taught myself JavaScript (and by extension even more HTML and CSS) using freeCodeCamp, a fantastic free, open-source, non-profit learning platform for aspiring programmers like myself! This is the reason certain projects may reference this platform in some way i.e the "creature-search-app" project under "other-projects" refers to a certain API hosted by freeCodeCamp, for instance. Please note, while the idea for some of these projects came from freeCodecamp, all the code displayed in these folders (and all of the code displayed in any of my repositories) is fully written by me.
+
 Each project README.md will have a link to the GitHub Pages of that project, so you can run it without having to clone or download repositories!
